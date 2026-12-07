@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name          = "VH_Beautify"
-  s.version       = "1.4.5"
+  s.version       = "1.4.6"
   s.summary       = "VHall iOS SDK #{s.name.to_s}"
   s.homepage     = 'https://www.vhall.com'
   s.author       = { "yu.qiu" => "415657636@qq.com" }
@@ -10,5 +10,5 @@ Pod::Spec.new do |s|
   s.platform        = :ios, '15.0'
   s.module_name     = "#{s.name.to_s}"
   s.vendored_frameworks = 'VHYunFrameworks/VHBeautifyKit.framework','VHYunFrameworks/VHBFURender.framework'
-  s.dependency 'FURenderKit_name','8.13.0'
+  s.dependency 'FURenderKit_nama','8.13.0'
 end
