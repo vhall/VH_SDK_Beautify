@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name          = "VH_Beautify"
-  s.version       = "1.4.6"
+  s.version       = "1.5.0"
   s.summary       = "VHall iOS SDK #{s.name.to_s}"
   s.homepage     = 'https://www.vhall.com'
   s.author       = { "yu.qiu" => "415657636@qq.com" }

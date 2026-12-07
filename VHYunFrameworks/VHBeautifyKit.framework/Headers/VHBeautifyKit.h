@@ -6,7 +6,7 @@
 //
 
 #import <Foundation/Foundation.h>
-#import <IVHBeautifyModule.h>
+#import "IVHBeautifyModule.h"
 
 @interface VHBeautifyKit : NSObject
 
