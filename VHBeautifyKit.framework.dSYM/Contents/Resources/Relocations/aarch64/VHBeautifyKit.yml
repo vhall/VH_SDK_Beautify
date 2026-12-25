@@ -1,0 +1,24 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/momo/Library/Developer/Xcode/DerivedData/VHBeautify-azlvhlqrrrhwfigsktiksgpndahp/Build/Products/Release-iphoneos/VHBeautifyKit.framework/VHBeautifyKit'
+relocations:
+  - { offset: 0x5FDDA, size: 0x8, addend: 0x0, symName: _VHBeautifyKitVersionString, symObjAddr: 0x0, symBinAddr: 0x4960, symSize: 0x0 }
+  - { offset: 0x5FE0F, size: 0x8, addend: 0x0, symName: _VHBeautifyKitVersionNumber, symObjAddr: 0x40, symBinAddr: 0x49A0, symSize: 0x0 }
+  - { offset: 0x5FE4C, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit load]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xB0 }
+  - { offset: 0x5FE74, size: 0x8, addend: 0x0, symName: _kitInstance, symObjAddr: 0x3108, symBinAddr: 0x8520, symSize: 0x0 }
+  - { offset: 0x5FF02, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit load]', symObjAddr: 0x0, symBinAddr: 0x4000, symSize: 0xB0 }
+  - { offset: 0x5FF58, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit dealloc]', symObjAddr: 0xB0, symBinAddr: 0x40B0, symSize: 0x34 }
+  - { offset: 0x5FF8B, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit destroy]', symObjAddr: 0xE4, symBinAddr: 0x40E4, symSize: 0xBC }
+  - { offset: 0x5FFBA, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit shared]', symObjAddr: 0x1A0, symBinAddr: 0x41A0, symSize: 0x50 }
+  - { offset: 0x5FFED, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit beautifyManagerWithModuleClass:faceBundlePath:]', symObjAddr: 0x1F0, symBinAddr: 0x41F0, symSize: 0xF4 }
+  - { offset: 0x60054, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit setEffectKey:toValue:]', symObjAddr: 0x2E4, symBinAddr: 0x42E4, symSize: 0xA8 }
+  - { offset: 0x600A7, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit setEnable:]', symObjAddr: 0x38C, symBinAddr: 0x438C, symSize: 0x84 }
+  - { offset: 0x600E6, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit setCaptureImageOrientation:]', symObjAddr: 0x410, symBinAddr: 0x4410, symSize: 0x38 }
+  - { offset: 0x60129, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit currentModule]', symObjAddr: 0x448, symBinAddr: 0x4448, symSize: 0x4 }
+  - { offset: 0x6015E, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit getSDKVersion]', symObjAddr: 0x44C, symBinAddr: 0x444C, symSize: 0xC }
+  - { offset: 0x60191, size: 0x8, addend: 0x0, symName: '+[VHBeautifyKit isWhetherStringHasValue:]', symObjAddr: 0x458, symBinAddr: 0x4458, symSize: 0x11C }
+  - { offset: 0x601F4, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit enable]', symObjAddr: 0x574, symBinAddr: 0x4574, symSize: 0x8 }
+  - { offset: 0x6022B, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit module]', symObjAddr: 0x57C, symBinAddr: 0x457C, symSize: 0x8 }
+  - { offset: 0x60262, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit setModule:]', symObjAddr: 0x584, symBinAddr: 0x4584, symSize: 0x30 }
+  - { offset: 0x602A3, size: 0x8, addend: 0x0, symName: '-[VHBeautifyKit .cxx_destruct]', symObjAddr: 0x5B4, symBinAddr: 0x45B4, symSize: 0xC }
+...
