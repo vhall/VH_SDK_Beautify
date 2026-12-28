@@ -15,18 +15,18 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHBeautifyKit",
-            url: "https://你的下载地址/1.4.7/VHBeautifyKit.xcframework.zip",
-            checksum: "VHBeautifyKit.zip 的 checksum"
+            url: "https://github.com/vhall/VH_SDK_Beautify/tree/1.5.4/VHYunXCFrameworks/VHBeautifyKit.xcframework.zip",
+            checksum: "V1cfa8cfd925112c3cf7e370e9210b0fc34e7d47c68b45878a9906b94d84804f2"
         ),
         .binaryTarget(
             name: "VHBFURender",
-            url: "https://你的下载地址/1.4.7/VHBFURender.xcframework.zip",
-            checksum: "VHBFURender.zip 的 checksum"
+            url: "https://github.com/vhall/VH_SDK_Beautify/tree/1.5.4/VHYunXCFrameworks/VHBFURender.xcframework.zip",
+            checksum: "9e5e6ebb0fd343a6afe907e857d413cc139d2cfcfbc8a13b188f1831235cac76"
         ),
         .binaryTarget(
             name: "FURenderKit",
-            url: "https://你的下载地址/1.4.7/FURenderKit.xcframework.zip",
-            checksum: "FURenderKit.zip 的 checksum"
+            url: "https://github.com/vhall/VH_SDK_Beautify/tree/1.5.4/VHYunXCFrameworks/FURenderKit.xcframework.zip",
+            checksum: "bee519ac6cd04cc0313e842ae0de64a2ca76dbf6ce78d7ecab0a5f8cf75a800c"
         ),
         .target(
             name: "VH_Beautify",
@@ -43,10 +43,4 @@ let package = Package(
         )
     ]
 )
-//
-//  Empty.swift
-//  Pods
-//
-//  Created by Vhall on 2026/12/28.
-//
 
